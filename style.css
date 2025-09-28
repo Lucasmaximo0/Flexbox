@@ -20,10 +20,8 @@ h1 {
     background-color: antiquewhite;
     border: solid 2px #212427;
 
-    display: flex;
-    justify-content: flex-start;
-    align-items: flex-start;
-    flex-direction: row;
+    position: relative;
+    
 }
 
 .filho {
@@ -31,18 +29,24 @@ h1 {
     height: 80px;
     border-radius: 50px;
     text-align: center;
+    position: absolute;
 }
 
 .cor1 {
     background-color: #ED145B;
+    left: 0px;
 }
 
 .cor2 {
     background-color: #63B1BC;
+    bottom: 0px;
+    left: 175px;
 }
 
 .cor3 {
     background-color: #EFB661;
+    top: 130px;
+    left: 85px;
 }
 
 .instrucoes {
